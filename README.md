@@ -2,21 +2,13 @@
 
 Diceware-style passphrases with strength scoring — generated **entirely in the browser** using the Web Crypto API. Nothing is uploaded.
 
-## Live sites
+## Live demo
 
-| Site | URL |
-|---|---|
-| **Security Tools** (public hub) | [securitytools.co.za/tools/passgen/](https://securitytools.co.za/tools/passgen/) |
-| **Syn Eater** (consulting site) | [syneater.com/tools/passgen](https://syneater.com/tools/passgen) |
+Try it at **[securitytools.co.za/tools/passgen/](https://securitytools.co.za/tools/passgen/)**.
 
-Legacy subdomains such as `generator.securitytools.co.za` redirect to Security Tools.
+Legacy subdomains such as `generator.securitytools.co.za` redirect there.
 
-Production hosting lives in separate repos:
-
-- [Marzlio/securitytool.co.za](https://github.com/Marzlio/securitytool.co.za) — Security Tools hub
-- [SynEaterConsulting/Syneater-Website-2026](https://github.com/SynEaterConsulting/Syneater-Website-2026) — Syneater website
-
-This repository is the **shared engine source** (word lists, generation logic) and an optional **Python CLI**.
+The production site is hosted from [Marzlio/securitytool.co.za](https://github.com/Marzlio/securitytool.co.za). This repo holds the **engine source** (word lists, generation logic) and an optional **Python CLI**.
 
 ## Web app (local dev)
 
