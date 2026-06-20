@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy &amp; Security · Security Tools</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="legal-page">
+    <header class="site-header site-header--minimal">
+      <a href="/" class="brand">Security Tools</a>
+    </header>
+    <main class="legal-main">
+      <article class="legal-card">
+        <h1>Privacy &amp; Security</h1>
+        <p class="legal-meta">Last updated: 7 August 2025</p>
+        <section>
+          <h2>Our commitment</h2>
+          <p>
+            Security Tools built this passphrase generator to help people create strong, memorable
+            passwords. Protecting your privacy is fundamental to that mission.
+          </p>
+        </section>
+        <section>
+          <h2>What we never collect</h2>
+          <ul>
+            <li>
+              <strong>No passphrases are logged, stored, or transmitted.</strong> Generation runs
+              entirely in your browser using the Web Crypto API.
+            </li>
+            <li>No tracking cookies, analytics, or fingerprinting on this tool.</li>
+            <li>We do not ask for names, email addresses, or other personal information.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How it works</h2>
+          <p>
+            When you press <strong>Generate</strong>, your browser assembles a random passphrase from
+            a public word list plus optional digits and symbols. Nothing leaves your device.
+          </p>
+        </section>
+        <section>
+          <h2>Secure connection</h2>
+          <p>
+            Traffic to this site is served over HTTPS. Public HTTP requests are redirected to HTTPS.
+          </p>
+        </section>
+        <section>
+          <h2>Contact</h2>
+          <p>
+            Questions or vulnerability reports:
+            <a href="mailto:MarzlioZA@gmail.com">MarzlioZA@gmail.com</a>
+          </p>
+        </section>
+        <p class="legal-back"><a href="/">← Back to generator</a></p>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Security Tools</p>
+    </footer>
+    <script type="module">
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>

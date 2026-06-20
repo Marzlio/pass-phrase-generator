@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terms of Use · Security Tools</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="legal-page">
+    <header class="site-header site-header--minimal">
+      <a href="/" class="brand">Security Tools</a>
+    </header>
+    <main class="legal-main">
+      <article class="legal-card">
+        <h1>Terms of Use</h1>
+        <p class="legal-meta">Last updated: 7 August 2025</p>
+        <section>
+          <h2>Using this tool</h2>
+          <p>
+            This passphrase generator is provided free of charge for personal and commercial use.
+            You may generate passphrases for your own accounts and systems.
+          </p>
+        </section>
+        <section>
+          <h2>No warranty</h2>
+          <p>
+            The tool is offered &ldquo;as is&rdquo; without warranty. You are responsible for how
+            you use generated passphrases and for keeping them safe.
+          </p>
+        </section>
+        <section>
+          <h2>Not security testing</h2>
+          <p>
+            Using this website does not grant permission to test, scan, or attack any systems. Do not
+            use automated tools against this site beyond normal browsing.
+          </p>
+        </section>
+        <section>
+          <h2>Changes</h2>
+          <p>
+            We may update these terms. Continued use after changes are posted means you accept the
+            revised terms.
+          </p>
+        </section>
+        <p class="legal-back"><a href="/">← Back to generator</a></p>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Security Tools</p>
+    </footer>
+    <script type="module">
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>
